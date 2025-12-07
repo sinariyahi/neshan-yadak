@@ -1,0 +1,573 @@
+<!-- ======================== HEADER ============================ -->
+<header class="shadow-sm bg-white fixed-top selection">
+  <div class="container-fluid py-2">
+
+    <div class="d-flex justify-content-between align-items-center flex-row-reverse">
+
+      <!-- Right: Logo + Search -->
+      <div class="d-flex align-items-center gap-3 flex-row-reverse">
+
+        <!-- Logo -->
+        <a class="logo-box">
+          <img src="assets/images/icon-logo.svg" class="img-fluid">
+        </a>
+
+        <!-- Desktop Search -->
+        <div class="search-box d-none d-md-block position-relative">
+          <input type="text" class="form-control ps-3 pe-5" placeholder="جستجو در نشان یدک ...">
+          <i class="bi bi-search position-absolute top-50 end-0 translate-middle-y me-3 text-secondary"></i>
+        </div>
+
+      </div>
+
+      <!-- Left: Buttons -->
+      <div class="d-flex align-items-center gap-4">
+
+        <!-- Basket -->
+        <a class="basket-btn position-relative">
+          <i class="bi bi-basket-fill fs-3"></i>
+          <span class="basket-count">0</span>
+        </a>
+
+        <!-- Register -->
+        <a class="header-btn">
+          <i class="bi bi-person fs-3"></i>
+          <span>ثبت نام</span>
+        </a>
+
+        <!-- Login -->
+        <a class="header-btn">
+          <i class="bi bi-box-arrow-in-right fs-3"></i>
+          <span>ورود</span>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+</header>
+
+<!-- ======================== SLIDER SECTION============================ -->
+<section class="mt-5">
+  <div id="mainSlider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="2"></button>
+      <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="3"></button>
+      <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="4"></button>
+    </div>
+
+    <div class="carousel-inner rounded-4">
+
+      <div class="carousel-item active">
+        <img src="../../../assets/images/slide1.jpg" class="d-block w-100 slider-img">
+      </div>
+
+      <div class="carousel-item">
+        <img src="../../../assets/images/slide2.jpg" class="d-block w-100 slider-img">
+      </div>
+
+      <div class="carousel-item">
+        <img src="../../../assets/images/slide3.jpg" class="d-block w-100 slider-img">
+      </div>
+
+      <div class="carousel-item">
+        <img src="../../../assets/images/slide4.jpg" class="d-block w-100 slider-img">
+      </div>
+
+      <div class="carousel-item">
+        <img src="../../../assets/images/slide5.jpg" class="d-block w-100 slider-img">
+      </div>
+
+    </div>
+
+    <!-- Prev -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#mainSlider" data-bs-slide="prev" (click)="prevSlide()">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <!-- Next -->
+    <button class="carousel-control-next" type="button" data-bs-target="#mainSlider" data-bs-slide="next"  (click)="nextSlide()">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</section>
+
+<!-- ======================== CATEGORY SECTION ============================ -->
+<section class="bg-light py-4 selection">
+  <h3 class="text-center fw-bold mb-4 ">دسته‌بندی‌های نشان یدک</h3>
+
+  <div class="container">
+    <div class="row g-3">
+
+      <!-- REPEAT SAMPLE -->
+      <div class="col-6 col-md-3">
+        <div class="category-box">
+          <img src="assets/images/برقی.png" class="category-img">
+          <h6 class="mt-2 fw-bold text-center">برقی</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="category-box">
+          <img src="assets/images/تزئینات.png" class="category-img">
+          <h6 class="mt-2 fw-bold text-center">تزئینات</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="category-box">
+          <img src="assets/images/ترمز.png" class="category-img">
+          <h6 class="mt-2 fw-bold text-center">ترمز</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="category-box">
+          <img src="assets/images/موتوری.png" class="category-img">
+          <h6 class="mt-2 fw-bold text-center">موتوری</h6>
+        </div>
+      </div>
+
+    </div>
+
+       <div class="row g-3">
+
+      <!-- REPEAT SAMPLE -->
+      <div class="col-6 col-md-3">
+        <div class="category-box">
+          <img src="assets/images/انتقال-قدرت.png" class="category-img">
+          <h6 class="mt-2 fw-bold text-center">انتقال قدرت</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="category-box">
+          <img src="assets/images/ترمز.png" class="category-img">
+          <h6 class="mt-2 fw-bold text-center">سیستم ترمز</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="category-box">
+          <img src="assets/images/تسمه.png" class="category-img">
+          <h6 class="mt-2 fw-bold text-center">تسمه</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="category-box">
+          <img src="assets/images/فرمان.png" class="category-img">
+          <h6 class="mt-2 fw-bold text-center">سیستم فرمان</h6>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ======================== OFFER SECTION ============================ -->
+<section class="py-5 bg-danger text-white">
+  <div class="container selection">
+
+    <div class="d-flex justify-content-between align-items-center flex-row-reverse">
+      <h3 class="fw-bold text-white">پیشنهـادهای شگفت‌انگیز</h3>
+    </div>
+
+    <div class="row g-3 mt-1">
+
+      <!-- OFFER ITEM -->
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/001.jpg" class="offer-img">
+          <p class="offer-title">میل فرمان ( قرقری فرمان ) پراید عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/002.jpg" class="offer-img">
+          <p class="offer-title">واتر پمپ وانت نیسان z24 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/003.jpg" class="offer-img">
+          <p class="offer-title">سرچرخ پژو 405 - 22 خار با ABS (طرح Cofco،خاروسط) عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/004.jpg" class="offer-img">
+          <p class="offer-title">سگدست چپ تیبا طرح جدید عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/005.jpg" class="offer-img">
+          <p class="offer-title">دینام روآ-آردی عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/006.jpg" class="offer-img">
+          <p class="offer-title">فشنگی آب پراید (مهره حرارتی) عظام</p>
+        </div>
+      </div>
+
+    </div>
+
+     <div class="row g-3 mt-1">
+
+      <!-- OFFER ITEM -->
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/007.jpg" class="offer-img">
+          <p class="offer-title">اورینگ باک پژو 405 ( 7 درجه ) عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/008.jpg" class="offer-img">
+          <p class="offer-title">واشر گلوئی اگزوز پراید عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/009.jpg" class="offer-img">
+          <p class="offer-title">سوپاپ دود پیکان ( تعمیر اول) عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/010.jpg" class="offer-img">
+          <p class="offer-title">بسته 4 عددی پیستون تیبا سایز 025 (تعمیر اول) عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/011.jpg" class="offer-img">
+          <p class="offer-title">سوپاپ دود پیکان ( تعمیر اول) عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/012.jpg" class="offer-img">
+          <p class="offer-title">بسته 4 عددی پیستون تیبا سایز 025 (تعمیر اول) عظام</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ======================== SLIDE SECTION ============================ -->
+<section class="py-4">
+  <div class="container-fluid px-0">
+    <div class="row g-0">
+
+      <div class="col-6 col-md-6 col-lg-3">
+        <a href="#">
+          <img src="../../../assets/images/product1.jpg" class="img-fluid w-100">
+        </a>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3">
+        <a href="#">
+          <img src="../../../assets/images/product2.jpg" class="img-fluid w-100">
+        </a>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3">
+        <a href="#">
+          <img src="../../../assets/images/product3.jpg" class="img-fluid w-100">
+        </a>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3">
+        <a href="#">
+          <img src="../../../assets/images/product4.jpg" class="img-fluid w-100">
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================== NEW PRODUCTS ============================ -->
+<section class="container my-5 selection">
+
+  <div class="d-flex justify-content-between flex-row-reverse">
+    <h3 class="fw-bold">جدیدترین محصولات</h3>
+    <a class="offer-all">مشاهده همه</a>
+  </div>
+
+    <div class="row g-3 mt-1">
+
+      <!-- OFFER ITEM -->
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product1.jpg" class="offer-img">
+          <p class="newProduct-title">استارت گروه پژو 405 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product2.jpg" class="offer-img">
+          <p class="newProduct-title">آفتامات (رگلاتور) پراید - طرح قدیم عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product3.jpg" class="offer-img">
+          <p class="newProduct-title">کمک فنر عقب پژو 405 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product4.jpg" class="offer-img">
+          <p class="newProduct-title">استارت گروه ال نود عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product5.jpg" class="offer-img">
+          <p class="newProduct-title">کیت کلاچ پژو 405 طرح پلاس عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product6.jpg" class="offer-img">
+          <p class="newProduct-title">دینام R2 عظام</p>
+        </div>
+      </div>
+
+    </div>
+
+     <div class="row g-3 mt-1">
+
+      <!-- OFFER ITEM -->
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product7.jpg" class="offer-img">
+          <p class="newProduct-title">اتوماتیک (سلونوئید) استارت گروه 405 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product8.jpg" class="offer-img">
+          <p class="newProduct-title">کیت کلاچ پژو 405 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product9.jpg" class="offer-img">
+          <p class="newProduct-title">ذغال استارت عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product10.jpg" class="offer-img">
+          <p class="newProduct-title">مک فنر جلو پژو 405 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product11.jpg" class="offer-img">
+          <p class="newProduct-title">سرسیلندر پراید کاربراتور عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/new-product12.jpg" class="offer-img">
+          <p class="newProduct-title">دینام پراید 90 آمپر عظام</p>
+        </div>
+      </div>
+
+    </div>
+
+
+</section>
+
+<!-- ======================== NEW SPECIAL1  ============================ -->
+<section class="py-5 bg-primary text-white selection">
+
+    <div class="container">
+
+    
+  <div class="d-flex justify-content-between flex-row-reverse">
+    <h3 class="fw-bold text-white">پیشنهـادهای ویــژه</h3>
+  </div>
+
+    <div class="row g-3 mt-1">
+
+      <!-- OFFER ITEM -->
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special1.jpg" class="offer-img">
+          <p class="special-title">مهره دنده عقب پراید عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special2.jpg" class="offer-img">
+          <p class="special-title">کمک فنر عقب دانگ فنگ عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special3.jpg" class="offer-img">
+          <p class="special-title">فشنگی استپ دنده عقب گیربکس پژو 405 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special4.jpg" class="offer-img">
+          <p class="special-title">سوپاپ هوای پیکان (استاندارد ) عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special5.jpg" class="offer-img">
+          <p class="special-title">بوش جناقی پژو 405 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special6.jpg" class="offer-img">
+          <p class="special-title">تسمه دینام پژو 405 (6PK1660) - ساخت آلمان عظام</p>
+        </div>
+      </div>
+
+    </div>
+
+     <div class="row g-3 mt-1">
+
+      <!-- OFFER ITEM -->
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special7.jpg" class="offer-img">
+          <p class="special-title">بوش دسته موتور گرد کائوچویی پژو 206 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special8.jpg" class="offer-img">
+          <p class="special-title">کیت کلاچ پژو 206 تیپ 5 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special9.jpg" class="offer-img">
+          <p class="special-title">پمپ هیدرولیک جعبه فرمان پژو 405 عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special10.jpg" class="offer-img">
+          <p class="special-title">آرمیچر استارت - طرح جدید عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special11.jpg" class="offer-img">
+          <p class="special-title">پلوس کامل پژو 206 بلند 22 خار (راست) عظام</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-lg-2">
+            <div class="offer-card p-2 shadow-sm text-center">
+          <img src="assets/images/special12.jpg" class="offer-img">
+          <p class="special-title">پیچ تخلیه روغن ( کارتر ) پژو 405 عظام</p>
+        </div>
+      </div>
+
+    </div>
+</div>
+
+</section>
+
+<!-- ======================== FOOTER ============================ -->
+<footer class="bg-light mt-5 pt-4 selection">
+
+  <div class="container">
+
+    <div class="row text-center">
+
+      <div class="col-6 col-md-3 mb-4">
+        <img src="assets/images/tahvil-express.svg" class="footer-icon">
+        <p class="footer-text">روش‌های متنوع تحویل</p>
+      </div>
+
+      <div class="col-6 col-md-3 mb-4">
+        <img src="assets/images/online-support.svg" class="footer-icon">
+        <p class="footer-text">پاسخگویی آنلاین</p>
+      </div>
+
+      <div class="col-6 col-md-3 mb-4">
+        <img src="assets/images/guaranti.svg" class="footer-icon">
+        <p class="footer-text">گارانتی کالا</p>
+      </div>
+
+      <div class="col-6 col-md-3 mb-4">
+        <img src="assets/images/guaranti-object.svg" class="footer-icon">
+        <p class="footer-text">ضمانت اصل بودن</p>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="text-center mb-3">
+      <img src="assets/images/icon-logo.svg" width="180">
+    </div>
+
+    <div class="d-flex justify-content-center gap-4">
+      <a class="footer-link">درباره ما</a>
+      <a class="footer-link">تماس با ما</a>
+      <a class="footer-link">قوانین و مقررات</a>
+    </div>
+
+    <p class="text-center mt-3 text-secondary copyright">
+      <i class="bi bi-c-circle circle"></i> نشان یدک ۱۴۰۵
+    </p>
+
+  </div>
+
+</footer>
+
